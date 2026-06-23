@@ -1,0 +1,3 @@
+El curso 1 con el profesor 1 Capacidad 30
+El curso 2 con el profesor 2 Capacidad 20
+El curso 3 con el profesor 3 Capacidad 30

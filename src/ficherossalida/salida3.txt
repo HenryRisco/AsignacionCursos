@@ -1,0 +1,7 @@
+Curso 1 -> Aula C (capacidad 49) -> Profesor 7
+Curso 2 -> Aula C (capacidad 39) -> Profesor 6
+Curso 3 -> Aula C (capacidad 42) -> Profesor 2
+Curso 5 -> Aula C (capacidad 42) -> Profesor 4
+Curso 4 -> Aula B (capacidad 28) -> Profesor 1
+Curso 7 -> Aula C (capacidad 43) -> Profesor 3
+Curso 6 -> Aula B (capacidad 21) -> Profesor 5
